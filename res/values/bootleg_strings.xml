@@ -69,6 +69,7 @@
 
     <!-- About Bootleggers  -->
     <string name="about_bootleg_small_title">About us</string>
+    <string name="about_bootleg_build_info_title">About the build</string>
     <string name="about_bootleg_small_summary">Some more info about our project</string>
 
     <!-- DUMPSTER - About Section strings -->
@@ -85,7 +86,7 @@
     <string name="bootleg_ex_summary_addons">Recommended list of Themes and Mods from our part (a.k.a honest advertisement)</string>
     <string name="bootleg_ex_title_sharemsg">Share our ROM</string>
     <string name="bootleg_ex_summary_sharemsg">Make people know about us and our work! We\'ll really appreciate it.</string>
-    <string name="bootleg_ab_madstinky_test">It seems that you\'re running a testing build, that obviously means that you\'re using a totally experimental build, and bugs and things crashing are expected. If the bugs you\'re facing aren\'t listed on the post from this build, please, take care to report it to the right person (in this case, the person who built this). Thanks</string>
+    <string name="bootleg_ab_testing_build">It seems that you\'re running a testing build, that obviously means that you\'re using a totally experimental build, and bugs and things crashing are expected. If the bugs you\'re facing aren\'t listed on the post from this build, please, take care to report it to the right person (in this case, the person who built this). Thanks</string>
     <string name="bootleg_changelog_title">See the changelog</string>
     <string name="bootleg_changelog_summary">See the latest changes added on this build</string>
 
@@ -128,6 +129,16 @@
     <string name="bootleg_ri_summary_ota">Check if there\'s any new release</string>
     <string name="bootleg_ri_title_musicode">Musical Codename</string>
     <string name="bootleg_ri_summary_musicode" formatted="false">%1s</string>
+    <!-- Build date, parsed? -->
+    <string name="bootleggers_build_date">Build date</string>
+    <!-- About phone screen, device maintainer name -->
+    <string name="device_maintainer">Who to blame (Maintainer)</string>
+    <!-- Build types, now with translations -->
+    <string name="bootleg_type_official">Official</string>
+    <string name="bootleg_type_unofficial">Unofficial</string>
+    <string name="bootleg_type_unknown">Unsupported</string>
+    <string name="bootleg_type_unknown_extra" translatable="false">¯\\_(ツ)_/¯</string>
+    <string name="bootleggers_releasetype_skeleton" formatted="false">%1s (%2s)</string>
 
     <!-- General strings -->
     <string name="ok">OK</string>

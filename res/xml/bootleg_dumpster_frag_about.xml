@@ -19,6 +19,37 @@
         xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
 
     <PreferenceCategory
+        android:title="@string/about_bootleg_build_info_title"
+        android:key="pref_bootleg_rominfo">
+
+        <Preference
+            android:key="bootleg_rom_version_raw"
+            android:title="@string/bootleggers_info_version"
+            android:summary="@string/summary_placeholder" />
+
+        <Preference
+            android:key="bootleg_build_date"
+            android:title="@string/bootleggers_build_date"
+            android:summary="@string/summary_placeholder" />
+
+        <Preference
+            android:key="bootleg_device_maintainer"
+            android:title="@string/device_maintainer"
+            android:summary="@string/summary_placeholder" />
+
+        <Preference
+            android:key="bootleg_release_type"
+            android:title="@string/bootleg_ri_title_buildtype"
+            android:summary="@string/summary_placeholder" />
+
+        <Preference
+            android:key="bootleg_musical_codename"
+            android:title="@string/bootleg_ri_title_musicode"
+            android:summary="@string/summary_placeholder" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:title="@string/bootleg_pref_title_about_us"
         android:key="pref_bootleg_aboutus">
 
@@ -32,7 +63,7 @@
         <Preference
             android:key="bootleg_thanku"
             android:title="@string/bootleg_ab_title_thankssec"
-            android:summary="@string/bootleg_ab_summary_thankssec">
+            android:summary="@string/bootleg_ab_summary_thanksclean">
             <intent
                 android:action="android.intent.action.VIEW"
                 android:data="https://bootleggersrom.github.io/about/#thanks" />
@@ -87,7 +118,7 @@
 
     <com.android.settingslib.widget.FooterPreference
         android:key="footer_alert_testbuild"
-        android:title="@string/bootleg_ab_madstinky_test"
+        android:title="@string/bootleg_ab_testing_build"
         android:selectable="false"
         settings:searchable="false"/>
 
